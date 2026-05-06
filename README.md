@@ -81,12 +81,11 @@ src/
 - Deleting custom categories reassigns old transactions to `Uncategorized`.
 - CSV export always follows active filters.
 
-## Author
-
+## Author 
 DuyDX
 
 ## Screenshots
 
-![Main](./main.png)
+![Main](./public/main.png)
 
-![Add](./add.png)
+![Add](./public/add.png)
